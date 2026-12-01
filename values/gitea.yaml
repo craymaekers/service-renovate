@@ -1,0 +1,13 @@
+existingSecret: renovate-gitea-token
+
+renovate:
+  config: |-
+    {
+      "platform": "gitea",
+      "endpoint": "http://repositories.services.raymaekers.net/api/v1",
+      "autodiscover": true,
+      "repositories": [
+        "chris/service-*",
+        "chris/system-upgrade"
+      ]
+    }
