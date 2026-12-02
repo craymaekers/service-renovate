@@ -1,9 +1,9 @@
-existingSecret: renovate-gitea-token
+existingSecret: renovate-forgejo-token
 
 renovate:
   config: |-
     {
-      "platform": "gitea",
+      "platform": "forgejo",
       "endpoint": "http://repositories.services.raymaekers.net/api/v1",
       "autodiscover": true,
       "repositories": [

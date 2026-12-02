@@ -3,7 +3,7 @@ kind: Kustomization
 
 namespace: renovate
 
-# Create renovate-gitea-token in this namespace with RENOVATE_TOKEN and GITHUB_COM_TOKEN keys.
+# Create renovate-forgejo-token in this namespace with RENOVATE_TOKEN and GITHUB_COM_TOKEN keys.
 helmCharts:
   - name: renovate
     repo: oci://ghcr.io/renovatebot/charts
@@ -12,7 +12,7 @@ helmCharts:
     namespace: renovate
     valuesFile: values/workload.yaml
     additionalValuesFiles:
-      - values/gitea.yaml
+      - values/forgejo.yaml
     valuesInline:
       image:
         tag: 45.9.0
